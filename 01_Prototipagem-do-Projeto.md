@@ -41,7 +41,7 @@ Tela principal, tela de eventos, tela de equipe e tela de metas.
 
 
 |   | Cronograma|  Equipe | Metas|
-| ------------ | ------------ | ------------ |
+| ------------ | ------------ | ------------ | ------------ |
 | |   | X | |
 | |   | X | |
 | | X  | X | |
