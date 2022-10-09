@@ -102,9 +102,9 @@ Como será uma plataforma com pagamentos por assinatura, o usuario não terá pe
 
 ## Definição dos responsáveis por Entidade
 
-### Bernardo Macedo *Cronograma*
-### Rodrigo Teixeira *Equipe*
-### Vinicius Drummond *Metas*
+**Bernardo Macedo** *Cronograma*
+**Rodrigo Teixeira** *Equipe*
+**Vinicius Drummond** *Metas*
 
 
 ## Responsividade Mobile First
