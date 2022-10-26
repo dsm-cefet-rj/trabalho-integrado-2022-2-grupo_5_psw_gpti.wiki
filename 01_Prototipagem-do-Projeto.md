@@ -64,22 +64,20 @@ Como será uma plataforma com pagamentos por assinatura, o usuario não terá pe
 
 |   | Usuário  |  Capitão|  Admin|
 | ------------ | ------------ | ------------ | ------------ |
-| |   | X | |
-| |   | X | |
-| | X  | X | |
-| |   | X | |
-| | X  |  X| |
-| | x | X | |
-| |x  | X | |
-| |   x| X | |
-| |  x | X | |
-| |  x | X | |
-| | x  | X  | |
-| | x  |  X| |
-| |  x | X  | |
-| |  x | X  | |
-| |  x |  X  | |
-
+|Adicionar evento|  |  | |
+|Editar evento|   |  | |
+|Deletar evento|   |  | |
+|Ler cronograma|  |  | |
+|Criar equipe |   |  | |
+|Adicionar membros|  | | |
+|Editar membros |  |  | |
+|Visualizar membros |   |  | |
+|Deletar equipe|   |  | |
+|Adicionar meta|   |  | |
+|Editar meta|   |   | |
+|Deletar meta|   |  | |
+|Ler meta |   |   |  |
+|Ler relatório de desempenho|   |   | |
 
 ## Priorização dos requisitos
 
