@@ -68,16 +68,16 @@ Como será uma plataforma com pagamentos por assinatura, o usuario não terá pe
 |Adicionar evento|  |  X| X|
 |Editar evento|   |  X| X|
 |Deletar evento|   |  X| X|
-|Ler cronograma|  |  X| X|
-|Criar equipe |   |  X| X|
+|Ler cronograma|  X|  X| X|
+|Criar equipe |   |  | X|
 |Adicionar membros|  | X| X|
 |Editar membros |  |  X| X|
-|Visualizar membros |   |  X| X|
+|Visualizar membros |   X|  X| X|
 |Deletar equipe|   |  | X|
 |Adicionar meta|   |  | X|
 |Editar meta|   |   X| X|
 |Deletar meta|   |  X| X|
-|Ler meta |   |   X|  X|
+|Ler meta |   X|   X|  X|
 |Ler relatório de desempenho|   |   X| X|
 
 ## Priorização dos requisitos
