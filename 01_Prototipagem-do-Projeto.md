@@ -62,23 +62,23 @@ Tela principal, tela de eventos, tela de equipe e tela de metas.
 
 Como será uma plataforma com pagamentos por assinatura, o usuario não terá permissão para criação de seu perfil de acesso.
 
-|   | Usuário  |  Admin  | 
-| ------------ | ------------ | ------------ |
-| |   | X |
-| |   | X |
-| | X  | X |
-| |   | X |
-| | X  |  X|
-| | x | X |
-| |x  | X |
-| |   x| X |
-| |  x | X |
-| |  x | X |
-| | x  | X  |
-| | x  |  X|
-| |  x | X  |
-| |  x | X  |
-| |  x |  X  |
+|   | Usuário  |  Capitão|  Admin|
+| ------------ | ------------ | ------------ | ------------ |
+| |   | X | |
+| |   | X | |
+| | X  | X | |
+| |   | X | |
+| | X  |  X| |
+| | x | X | |
+| |x  | X | |
+| |   x| X | |
+| |  x | X | |
+| |  x | X | |
+| | x  | X  | |
+| | x  |  X| |
+| |  x | X  | |
+| |  x | X  | |
+| |  x |  X  | |
 
 
 ## Priorização dos requisitos
