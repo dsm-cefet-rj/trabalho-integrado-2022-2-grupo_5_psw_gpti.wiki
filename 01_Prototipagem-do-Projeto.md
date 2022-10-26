@@ -42,20 +42,20 @@ Tela principal, tela de eventos, tela de equipe e tela de metas.
 
 |   | Cronograma|  Equipe | Metas|
 | ------------ | ------------ | ------------ | ------------ |
-| |   | X | |
-| |   | X | |
-| | X  | X | |
-| |   | X | |
-| | X  |  X| |
-| | x | X | |
-| |x  | X | |
-| |   x| X | |
-| |  x | X | |
-| |  x | X | |
-| | x  | X  | |
-| | x  |  X| |
-| |  x | X  | |
-| |  x | X  | |
+|Adicionar evento| C |  | |
+|Editar evento| RU  |  | |
+|Deletar evento| D  |  | |
+|Ler cronograma| R |  | |
+|Criar equipe |   |  C| |
+|Adicionar membros| x | C| |
+|Editar membros |x  | RUD | |
+|Visualizar membros |   | R | |
+|Deletar equipe|  x | D | |
+|Adicionar meta|  x | X |C |
+|Editar meta| x  | X  |RU |
+|Deletar meta| x  |  X|D |
+|Ler meta |  x | X  |R |
+|Ler relatório de desempenho|  x | R  | |
 | |  x |  X  | |
 
 ## Matriz Perfil x Funcionalidade
