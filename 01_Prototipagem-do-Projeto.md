@@ -60,25 +60,25 @@ Tela principal, tela de eventos, tela de equipe e tela de metas.
 
 ## Matriz Perfil x Funcionalidade
 
-Como será uma plataforma com pagamentos por assinatura, o usuario não terá permissão para criação de seu perfil de acesso.
+Como será uma plataforma com pagamentos por assinatura, o usuário não terá permissão para criação de seu perfil de acesso.
 
-|   | Usuário  |  Capitão|  Admin|
-| ------------ | ------------ | ------------ | ------------ |
-|Criar membro|  |  | X|
-|Adicionar evento|  |  X| X|
-|Editar evento|   |  X| X|
-|Deletar evento|   |  X| X|
-|Ler cronograma|  X|  X| X|
-|Criar equipe |   |  | X|
-|Adicionar membros|  | X| X|
-|Editar membros |  |  X| X|
-|Visualizar membros |   X|  X| X|
-|Deletar equipe|   |  | X|
-|Adicionar meta|   |  | X|
-|Editar meta|   |   X| X|
-|Deletar meta|   |  X| X|
-|Ler meta |   X|   X|  X|
-|Ler relatório de desempenho|   |   X| X|
+|   | Usuário  | Admin|
+| ------------ | ------------ | ------------ |
+|Criar membro|  |  X|
+|Adicionar evento|  |   X|
+|Editar evento|   |   X|
+|Deletar evento|   |  X|
+|Ler cronograma|  X|   X|
+|Criar equipe |   |  X|
+|Adicionar membros|  |  X|
+|Editar membros |  |   X|
+|Visualizar membros |   X|  X|
+|Deletar equipe|   |   X|
+|Adicionar meta|   |   X|
+|Editar meta|   |    X|
+|Deletar meta|   |   X|
+|Ler meta |   X|    X|
+|Ler relatório de desempenho|   |  X|
 
 ## Priorização dos requisitos
 
